@@ -1,6 +1,0 @@
-N, M = map(int, input().split())
-for i in range(N // 2):  # floor division (11 // 2 = 5)
-    print((".|." * (2*i + 1)).center(M, "-"))
-print("WELCOME".center(M, "-"))
-for i in range(N // 2):  # floor division (11 // 2 = 5)
-    print((".|." * (N - 2 - 2*i)).center(M, "-"))
