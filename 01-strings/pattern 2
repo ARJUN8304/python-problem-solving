@@ -1,0 +1,18 @@
+def print_rangoli(size):
+    # your code goes here
+    letters = "abcdefghijklmnopqrstuvwxyz"
+    width = 4 * size - 3
+    rows = []
+
+    for i in range(size):
+        left = list(letters[size - 1 - i:size][::-1])   # e.g. ['e', 'd', 'c']
+        row = "-".join(left + left[-2::-1])             # e-d-c-d-e
+        rows.append(row.center(width, "-"))  #append because of rowa=[]
+
+    for row in rows:                # top half plus the middle row
+        print(row)
+    for row in rows[-2::-1]:        # bottom half, mirrored
+        print(row)
+if __name__ == '__main__':
+    n = int(input())
+    print_rangoli(n)
