@@ -1,0 +1,7 @@
+arr=set(list(map(int,input().split())))
+m=int(input())
+drr=set(list(map(int,input().split())))
+difference=sorted(arr.symmetric_difference(drr))
+
+for i in difference:
+  print(i)  
