@@ -1,0 +1,13 @@
+n = int(input())
+s = set(map(int, input().split()))
+N=int(input())
+for i in range(N):
+    q=input().split()
+    if q[0]=='remove':
+        s.remove(int(q[1]))
+    elif q[0]=='discard':
+        s.discard(int(q[1])) 
+    elif q[0]=='pop':
+        s.pop()    
+result=sum(s)
+print(result)    
